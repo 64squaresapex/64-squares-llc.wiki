@@ -1,5 +1,5 @@
 ## INTRODUCTION 
-Data, data, and data. Go to the internet and search about data engineering, you will realize nowadays the concept of data engineering is been in the center of discussion. Massive amount of data is getting generated every day in most businesses today. 
+Data, data, and data. Go to the internet and search about data engineering, you will realize nowadays the concept of [data engineering](https://www.64-squares.com/data-engineering/) is been in the center of discussion. Massive amount of data is getting generated every day in most businesses today. 
 
 This may include the data generated out of the stock market apps, customers’ responses, everyday sales performance, website/app analytics data, and many more. 
 

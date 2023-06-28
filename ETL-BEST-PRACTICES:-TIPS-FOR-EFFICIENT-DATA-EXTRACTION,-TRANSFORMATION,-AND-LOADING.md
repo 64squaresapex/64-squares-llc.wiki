@@ -19,3 +19,5 @@ One of the most essential parts of the ETL best practices is a clear understandi
 An audit of data sources includes assessing the information quality and usefulness of the available data for fulfilling the business requirement. Data auditing includes data profiling and assessing poor-quality data and its impact on organizational performance.
 
 Read Full blog @ [https://www.64-squares.com/etl-best-practices-tips-for-efficient-data-extraction-transformation-and-loading/](https://www.64-squares.com/etl-best-practices-tips-for-efficient-data-extraction-transformation-and-loading/)
+
+Website - [https://www.64-squares.com/](https://www.64-squares.com/)

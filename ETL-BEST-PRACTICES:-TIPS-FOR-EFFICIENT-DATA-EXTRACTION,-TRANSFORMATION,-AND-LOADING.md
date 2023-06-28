@@ -1,7 +1,7 @@
 ## ETL BEST PRACTICES – INTRODUCTION
 Everyone reading this blog must agree that Data engineering is a vast domain nowadays with the growing amount of online and offline data. With the growing online data flow, fetching data from multiple sources to one place is a considerable challenge. The data integration process of extracting data from multiple sources, transforming data, and loading it into the destination database is called the ETL process. Here we are discussing ETL best practices to follow.
 
-ETL stands for Extract, Transform, and Load in the data engineering businesses.
+ETL stands for Extract, Transform, and Load in the [data engineering businesses](https://www.64-squares.com/data-engineering/).
 
 * Extract data from the source.
 * Transform the data into a suitable format.
